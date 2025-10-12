@@ -1,0 +1,23 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / packaging
+build/
+*.egg-info/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Environment folders
+.env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Custom project ignores
+twigger.egg-info/

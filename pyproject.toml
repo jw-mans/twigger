@@ -1,0 +1,13 @@
+[project]
+name = "twigger"
+version = "0.1.0"
+description = "CLI utility to display file and directory structure"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "jw_mans", email = "daniiljermakiw@gmail.com" }
+]
+license = { text = "MIT" }
+
+[project.scripts]
+twigger = "twigger.__main__:main"
